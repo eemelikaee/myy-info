@@ -1,0 +1,109 @@
+/* --- Base --- */
+body {
+    font-family: "Vazirmatn", sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background: #f5f7fa;
+    color: #333;
+}
+
+/* --- Hero Section --- */
+.hero {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+     background: linear-gradient(135deg, #120e2f, #0a92c8);
+
+    background-size: 300% 300%;
+    animation: gradientBG 10s ease infinite;
+    color: rgb(255, 255, 255);
+}
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+.hero h1 { font-size: 48px; margin: 0; text-shadow: 2px 2px 5px rgba(0,0,0,0.3); }
+.hero p { font-size: 20px; margin: 10px 0 20px; }
+.hero .btn {
+    padding: 12px 30px; border-radius: 25px;
+    background: white; color: #727272;
+    text-decoration: none; font-weight: bold; transition: 0.3s;
+}
+.hero .btn:hover { background: #1a73e8; color: white; transform: scale(1.1); }
+
+/* --- Sections --- */
+section { padding: 80px 20px; max-width: 1200px; margin: auto; border-radius: 20px; margin-bottom: 40px; background: white; box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
+
+/* --- About --- */
+.about-container { display: flex; gap: 30px; flex-wrap: wrap; align-items: center; justify-content: center; }
+.about img { width: 250px; border-radius: 20px; box-shadow: 0 5px 25px rgba(0,0,0,0.2); }
+.about-text { max-width: 600px; }
+.personal-info { list-style: none; padding: 0; }
+.personal-info li { margin: 8px 0; font-weight: bold; }
+
+/* --- Skills --- */
+/* مهارت‌های غیر برنامه‌نویسی (کارت‌ها) */
+.skills-container { display: flex; flex-wrap: wrap; gap: 25px; justify-content: center; align-items: flex-start; }
+.skill-card {
+    width: 140px;
+    padding: 20px;
+    text-align: center;
+    border-radius: 20px;
+    background: #f1f5f9;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.5s;
+   
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+
+
+}
+
+.skill-card img {
+    width: 60px;  /* همه تصاویر یک اندازه */
+    height: 60px;
+    margin-bottom: 10px;
+    object-fit: contain; /* مطمئن میشه تصویر کشیده یا بریده نشه */
+    transition: transform 0.3s;
+}
+
+
+
+/* --- Projects --- */
+.project-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; }
+.project-card { background: #fdfdfd; border-radius: 20px; box-shadow: 0 5px 20px rgba(0,0,0,0.1); overflow: hidden; transition: transform 0.4s, box-shadow 0.4s; text-align: center; }
+.project-card:hover { transform: translateY(-10px) scale(1.05); box-shadow: 0 15px 40px rgba(0,0,0,0.3); }
+.project-card img { width: 100%; display: block; transition: transform 0.5s, filter 0.5s; }
+.project-card img:hover { transform: scale(1.1) rotate(2deg); filter: brightness(1.1); }
+.project-card h3 { margin: 15px 0 10px; }
+.project-card a {
+    display: inline-block; margin: 10px 0 20px; padding: 10px 20px; border-radius: 25px;
+    background: linear-gradient(45deg, #120e2f, #0a92c8); color: white; text-decoration: none; font-weight: bold; transition: 0.3s;
+}
+.project-card a:hover { background: #012554; transform: scale(1.05); }
+
+/* --- Testimonials --- */
+.testimonials { display: flex; flex-direction: column; gap: 25px; }
+.testimonial { background: #120e2f; padding: 25px; border-radius: 20px; box-shadow: 0 5px 15px #fdfdfd; font-style: italic; text-align: center; position: relative; color: white; }
+.testimonial span { display: block; margin-top: 15px; font-weight: bold; }
+
+/* --- Contact Form --- */
+form { display: flex; flex-direction: column; gap: 15px; max-width: 500px; margin: auto;  }
+input, textarea { padding: 12px; border-radius: 15px; border: 1px solid #000000; font-family: inherit; font-size: 16px; transition: 0.3s; }
+input:focus, textarea:focus { border-color: #006eff; box-shadow: 0 0 10px rgba(26,115,232,0.2); outline: none; }
+button { padding: 15px; border-radius: 25px; border: none; background: linear-gradient(45deg, #120e2f, #0a92c8); color: rgb(255, 255, 255); font-size: 16px; cursor: pointer; transition: 0.3s; }
+button:hover { background: linear-gradient(45deg, #00bcd4, #1a73e8); transform: scale(1.05); }
+
+/* --- Footer --- */
+.footer { background: #120e2f; color: rgb(255, 255, 255); text-align: center; padding: 20px; font-weight: bold; }
+
+/* --- Responsive --- */
+@media(max-width:768px){
+    .about-container { flex-direction: column; }
+    .hero h1 { font-size: 36px; }
+    .hero p { font-size: 18px; }
+}
